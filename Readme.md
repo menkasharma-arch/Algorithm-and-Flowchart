@@ -36,14 +36,17 @@ flowchart TD
 ```text 
 START
 INPUT 
-DECLARE Marks (3)
-DECLARE TOtal 0
-DECLARE Average 
+Mark 1, Mark 2, Mark 3
 
-For 1 to 3
-OUTPUT "Maths 90/100"
-OUTPUT "Science 85/100"
-OUTPUT "Social Studies 70/100"
+If 
+Mark 1 + Mark 2 + Mark 3 = Total
 
-Total == 245/300
+Then
+Average = 3/ Total
+
+
+END
+```
+
+### Flowchart
 
